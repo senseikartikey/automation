@@ -6,7 +6,7 @@ challenge to its **audio** mode, downloads the audio clip, transcribes it with
 **Google Cloud Speech-to-Text**, and types the answer back.
 
 This is the throwaway prototype that became the CAPTCHA-handling step in
-[`fda-automation-backend`](https://github.com/senseikartikey/fda-medwatch-submission-bot),
+[`fda-medwatch-submission-bot`](https://github.com/senseikartikey/fda-medwatch-submission-bot),
 which automates the FDA MedWatch consumer-report form.
 
 ## How it works
